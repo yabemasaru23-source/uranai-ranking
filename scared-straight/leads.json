@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-29 02:42",
- "generated_date": "2026-11-29",
+ "generated_at": "2026-11-30 02:59",
+ "generated_date": "2026-11-30",
  "new_count": 33,
- "deduped": 23,
+ "deduped": 39,
  "due_soon_count": 0,
  "total": 386,
  "items": [
@@ -166,7 +166,7 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ILXVkVEFhN3dXak1RbVFLeHVOVFJqLS1wTFhDdElUeGZTc3BSREN5aEhsb21LcmVvYnhYSlFrNE5Bbkd4UUJtYkJna3VfNmNKcjFGMEJUQXNNUTFNcEtfMWF5N202eWM2?oc=5",
    "org": "毎日新聞",
    "pref": "大分県",
-   "date": "2026-11-19",
+   "date": "2026-11-20",
    "source": "Google ニュース",
    "kind": "実施情報",
    "score": 25,
@@ -231,6 +231,20 @@
    "status": "open"
   },
   {
+   "id": "36edf0256eb4e591",
+   "title": "自転車の交通事故をスタントマンが再現 高知県仁淀川町で中学生が安全運転学ぶ",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtb3ZTSHM5NkE3Y0dPNC1UQzBNbTIwY1dubF9Bb1cxVlRuTDBEX250aEFkdmxseHZfN29BcDdfS2lINkZ3QWptWXJLOVl6UlVDdkNoV0IwNlpKejgwYnFn?oc=5",
+   "org": "高知新聞",
+   "pref": "高知県",
+   "date": "2026-11-18",
+   "source": "Google ニュース",
+   "kind": "実施情報",
+   "score": 25,
+   "first_seen": "2026-11-26",
+   "is_new": false,
+   "status": "open"
+  },
+  {
    "id": "a774d3a390e65337",
    "title": "衝突の激しさ実感 自転車事故スタントマンが再現/安全教室に高川学園高生６５０人",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pS2VaSVhxVE1WVjRQVV9HcDVaN2thR0RIZWQzT0hzN0E3MEN1TmJ4ZG5ZcUE2aXBfSEpTY3RlSXdleHBpbll3N2xDMmNqYkNRZHJyeUFkTFhFclduYWNLcFhzTVFLQUNtMmc?oc=5",
@@ -241,20 +255,6 @@
    "kind": "実施情報",
    "score": 25,
    "first_seen": "2026-11-17",
-   "is_new": false,
-   "status": "open"
-  },
-  {
-   "id": "36edf0256eb4e591",
-   "title": "自転車の交通事故をスタントマンが再現 高知県仁淀川町で中学生が安全運転学ぶ",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtb3ZTSHM5NkE3Y0dPNC1UQzBNbTIwY1dubF9Bb1cxVlRuTDBEX250aEFkdmxseHZfN29BcDdfS2lINkZ3QWptWXJLOVl6UlVDdkNoV0IwNlpKejgwYnFn?oc=5",
-   "org": "高知新聞",
-   "pref": "高知県",
-   "date": "2026-11-17",
-   "source": "Google ニュース",
-   "kind": "実施情報",
-   "score": 25,
-   "first_seen": "2026-11-26",
    "is_new": false,
    "status": "open"
   },
