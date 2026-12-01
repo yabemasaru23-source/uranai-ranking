@@ -1,11 +1,25 @@
 {
- "generated_at": "2026-11-30 02:59",
- "generated_date": "2026-11-30",
- "new_count": 33,
- "deduped": 39,
+ "generated_at": "2026-12-01 10:15",
+ "generated_date": "2026-12-01",
+ "new_count": 32,
+ "deduped": 19,
  "due_soon_count": 0,
- "total": 386,
+ "total": 387,
  "items": [
+  {
+   "id": "3409d8db99b00836",
+   "title": "スタントマンが再現 交通安全の意識向上図る 中川中学校で教室",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JclFXNlpIcE1LdXBMM25NYjhwbG01VkpiRzBZczV0TjdoVjdxNzJqY3lnYWc2NmlEdHVoSzJfVmtVZWpVWmZxWEllN0dlT1JLa1Z4RkU0akhBY3lVTjhwcUQ1bVQ?oc=5",
+   "org": "タウンニュース",
+   "pref": "神奈川県",
+   "date": "2026-11-30",
+   "source": "Google ニュース",
+   "kind": "実施情報",
+   "score": 25,
+   "first_seen": "2026-12-01",
+   "is_new": true,
+   "status": "open"
+  },
   {
    "id": "2907c6c26257b378",
    "title": "ＪＡスタントマンによる交通安全教室を行いました",
@@ -31,7 +45,7 @@
    "kind": "実施情報",
    "score": 25,
    "first_seen": "2026-11-28",
-   "is_new": true,
+   "is_new": false,
    "status": "open"
   },
   {
@@ -2039,7 +2053,7 @@
    "kind": "実施情報",
    "score": 25,
    "first_seen": "2026-09-04",
-   "is_new": true,
+   "is_new": false,
    "status": "open"
   },
   {
