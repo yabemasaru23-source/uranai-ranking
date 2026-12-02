@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-01 10:15",
- "generated_date": "2026-12-01",
- "new_count": 32,
- "deduped": 19,
+ "generated_at": "2026-12-02 17:04",
+ "generated_date": "2026-12-02",
+ "new_count": 31,
+ "deduped": 17,
  "due_soon_count": 0,
- "total": 387,
+ "total": 388,
  "items": [
   {
    "id": "3409d8db99b00836",
@@ -17,7 +17,7 @@
    "kind": "実施情報",
    "score": 25,
    "first_seen": "2026-12-01",
-   "is_new": true,
+   "is_new": false,
    "status": "open"
   },
   {
@@ -3131,7 +3131,7 @@
    "kind": "実施情報",
    "score": 25,
    "first_seen": "2026-08-29",
-   "is_new": true,
+   "is_new": false,
    "status": "open"
   },
   {
@@ -5036,6 +5036,20 @@
    "score": 25,
    "first_seen": "2026-10-22",
    "is_new": false,
+   "status": "open"
+  },
+  {
+   "id": "f59f6b5e29148a1c",
+   "title": "スタントマンが衝撃再現 矢本第二中学校 気迫で事故防止を強調",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE50VldqTWJNcHgxM1dtV2FramphQlkyaEVsWXFlUjNiZmNSZzRlSF81QW1VcWVFRFQzUWhXU01iaDlpUTg1Vng4RE42ZXrSAVZBVV95cUxPNXdUZGdrT3dkNmdRUTYySmhXVG1WVjI0cjlXNU1XQl8zSm1RS1EwakdpTnQyMzBBZmV1NDgweVlXdmNmVmpTYldCUTJVMEhUVF9BVExtdw?oc=5",
+   "org": "石巻日日新聞",
+   "pref": "宮城県",
+   "date": "2018-04-19",
+   "source": "Google ニュース",
+   "kind": "実施情報",
+   "score": 15,
+   "first_seen": "2026-12-02",
+   "is_new": true,
    "status": "open"
   },
   {
