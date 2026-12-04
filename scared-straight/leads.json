@@ -1,11 +1,25 @@
 {
- "generated_at": "2026-12-03 21:14",
- "generated_date": "2026-12-03",
+ "generated_at": "2026-12-04 10:51",
+ "generated_date": "2026-12-04",
  "new_count": 30,
- "deduped": 21,
+ "deduped": 18,
  "due_soon_count": 0,
- "total": 389,
+ "total": 390,
  "items": [
+  {
+   "id": "83995f97cb73ef0a",
+   "title": "スタントマンが再現 交通安全の意識向上図る 中川中学校で教室〈横浜市都筑区〉",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBTalBpMHVXLUJWeWlFXzAwMGM2RVZiMmNUZEdwNm9PUzFPcm9aNlRNWUhGX2pSOU4tTGM0ajRPUktnZ1V3RzdWS0wyZV9hb2JSN3Q0dmpWazVDTE5mRUY4X3ZqekpnMGxWbnNFMmtKVEFDWVhuenRTTzZ4d9IBgAFBVV95cUxORnI1Y0luZkFCTWxvRUZRclRMQ0prU2J4c1ZaOGhiaEVvQnpoczVSUlBEelpSbXpieWpVWnZBbzJ1aFdOcUFza0JZaElJY0FBZDBqXzZIc25xRm54NkNLUTBQWHJKVGpZd0dfRVpOZjZfVjRzb0hHaUgxVnFLNDdmRQ?oc=5",
+   "org": "ｄメニューニュース",
+   "pref": "神奈川県",
+   "date": "2026-12-03",
+   "source": "Google ニュース",
+   "kind": "実施情報",
+   "score": 25,
+   "first_seen": "2026-12-04",
+   "is_new": true,
+   "status": "open"
+  },
   {
    "id": "3409d8db99b00836",
    "title": "スタントマンが再現 交通安全の意識向上図る 中川中学校で教室",
@@ -101,7 +115,7 @@
    "kind": "実施情報",
    "score": 25,
    "first_seen": "2026-12-03",
-   "is_new": true,
+   "is_new": false,
    "status": "open"
   },
   {
