@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-04",
-  "updated": "2026-12-04T19:29:22.938533+09:00",
+  "date": "2026-12-05",
+  "updated": "2026-12-05T11:44:26.148408+09:00",
   "sources": {
     "めざまし占い": {
       "label": "フジテレビ｜公式",
       "ranks": {
-        "aries": 1,
-        "libra": 2,
-        "leo": 3,
-        "gemini": 4,
-        "aquarius": 5,
-        "sagittarius": 6,
-        "capricorn": 7,
-        "virgo": 8,
-        "scorpio": 9,
-        "pisces": 10,
-        "taurus": 11,
-        "cancer": 12
+        "taurus": 1,
+        "aquarius": 2,
+        "sagittarius": 3,
+        "scorpio": 4,
+        "gemini": 5,
+        "cancer": 6,
+        "virgo": 7,
+        "leo": 8,
+        "pisces": 9,
+        "libra": 10,
+        "aries": 11,
+        "capricorn": 12
       },
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "status": "success"
     },
     "マイナビニュース": {
@@ -117,7 +117,7 @@
       "status": "fallback"
     }
   },
-  "lastAttempt": "2026-12-04T19:29:22.938533+09:00",
+  "lastAttempt": "2026-12-05T11:44:26.148408+09:00",
   "lastAttemptStatus": "success",
   "fetchLog": [
     "✅ めざまし占い: 取得成功",
