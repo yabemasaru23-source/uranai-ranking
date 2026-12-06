@@ -1,11 +1,25 @@
 {
- "generated_at": "2026-12-05 03:11",
- "generated_date": "2026-12-05",
+ "generated_at": "2026-12-06 02:50",
+ "generated_date": "2026-12-06",
  "new_count": 30,
- "deduped": 39,
+ "deduped": 40,
  "due_soon_count": 0,
- "total": 391,
+ "total": 392,
  "items": [
+  {
+   "id": "1df2d97256fc0fbb",
+   "title": "スタントマン再現 自転車事故気を付けて 岡山・建部中で安全教室",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLRDBzRlduWWthQWdxZzdnNXVrQkp3cG5OVWhWMk1rd0pjemItN01BTDdfQlhVc19NaUdQVHFHZ2F3dGMwZlE2eUs0SXFReWdGWUZLZnkzNktBT0NQbG5UYWYxODY0Vms?oc=5",
+   "org": "山陽新聞",
+   "pref": "岡山県",
+   "date": "2026-12-04",
+   "source": "Google ニュース",
+   "kind": "実施情報",
+   "score": 25,
+   "first_seen": "2026-12-06",
+   "is_new": true,
+   "status": "open"
+  },
   {
    "id": "83995f97cb73ef0a",
    "title": "スタントマンが再現 交通安全の意識向上図る 中川中学校で教室〈横浜市都筑区〉",
@@ -185,7 +199,7 @@
    "kind": "実施情報",
    "score": 25,
    "first_seen": "2026-12-05",
-   "is_new": true,
+   "is_new": false,
    "status": "open"
   },
   {
@@ -2186,7 +2200,7 @@
    "id": "2252e99d9d9657cb",
    "title": "スタントマンが事故再現 「こんなに怖いものとは知らなかった」 香芝高校で自転車交通安全教室",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kNEMwVkRXVy1UdUhNaV9aYUpfRFFTZTJQR2tPRHpmLVlISjZyTmYtY2N1c0gwU2VHcjM0ZHk3Q3FLVUlhcDJJdkpMMVpXeWhXV2Q3WEptRVlsakZZck00?oc=5",
-   "org": "奈良新聞",
+   "org": "奈良新聞デジタル",
    "pref": "奈良県",
    "date": "2026-05-15",
    "source": "Google ニュース",
