@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-06 02:50",
- "generated_date": "2026-12-06",
- "new_count": 30,
- "deduped": 40,
+ "generated_at": "2026-12-07 02:55",
+ "generated_date": "2026-12-07",
+ "new_count": 29,
+ "deduped": 36,
  "due_soon_count": 0,
  "total": 392,
  "items": [
@@ -17,7 +17,7 @@
    "kind": "実施情報",
    "score": 25,
    "first_seen": "2026-12-06",
-   "is_new": true,
+   "is_new": false,
    "status": "open"
   },
   {
