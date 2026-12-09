@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08 07:19",
- "generated_date": "2026-12-08",
- "new_count": 29,
- "deduped": 37,
+ "generated_at": "2026-12-09 06:14",
+ "generated_date": "2026-12-09",
+ "new_count": 28,
+ "deduped": 35,
  "due_soon_count": 0,
  "total": 393,
  "items": [
@@ -82,7 +82,7 @@
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBZTMzX0w2RFM1MVpIODVuRm93WG10cVJnUU1MczFFU0tfczh1MzlHTXRkcGwzMU56QzlhSEhPNEZ1R01FamFhemRnb0VreHgyT3FrWVM1eGg3akhTWldTcE82MnR1U0ZvZFRHNmFlZG1TTXZ1OTFlcDFYT1Mzd28?oc=5",
    "org": "Yahoo!ニュース",
    "pref": "三重県",
-   "date": "2026-11-26",
+   "date": "2026-11-27",
    "source": "Google ニュース",
    "kind": "実施情報",
    "score": 25,
@@ -1207,7 +1207,7 @@
    "kind": "実施情報",
    "score": 25,
    "first_seen": "2026-12-08",
-   "is_new": true,
+   "is_new": false,
    "status": "open"
   },
   {
