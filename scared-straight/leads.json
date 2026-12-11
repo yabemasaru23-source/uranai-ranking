@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-10 10:02",
- "generated_date": "2026-12-10",
- "new_count": 30,
- "deduped": 36,
+ "generated_at": "2026-12-11 11:12",
+ "generated_date": "2026-12-11",
+ "new_count": 32,
+ "deduped": 39,
  "due_soon_count": 0,
- "total": 395,
+ "total": 398,
  "items": [
   {
    "id": "46b1332418f83eeb",
@@ -17,7 +17,7 @@
    "kind": "実施情報",
    "score": 25,
    "first_seen": "2026-12-10",
-   "is_new": true,
+   "is_new": false,
    "status": "open"
   },
   {
@@ -31,6 +31,48 @@
    "kind": "実施情報",
    "score": 25,
    "first_seen": "2026-12-10",
+   "is_new": true,
+   "status": "open"
+  },
+  {
+   "id": "eae6ecd8b44b5840",
+   "title": "スタントマンが事故を再現 自転車事故の怖さを 高校で交通安全教室【愛媛】（2026年12月10日掲載）｜南海放送NEWS NNN",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeFRBS1JDRGVqbHVVbHdUckdBUjJZbm1HNV9hbmRfaU5mZEVDQ0R3Q3VuSzNQTDAzZlc2dW9CQmloU1h1MWJPcnVJTVFSLXZtUHljVGY3X0s2QmtTaFlhTHJHd0xzUHFvTEU0RzJiQmNCTm5VZWtmcHFvY2d2aE42dXhzeWpIMG8?oc=5",
+   "org": "日テレNEWS NNN",
+   "pref": "愛媛県",
+   "date": "2026-12-10",
+   "source": "Google ニュース",
+   "kind": "実施情報",
+   "score": 25,
+   "first_seen": "2026-12-11",
+   "is_new": true,
+   "status": "open"
+  },
+  {
+   "id": "ce8d87c55b677d82",
+   "title": "自転車と車の事故をリアルに再現 スタントマンによる交通安全教室 | 愛媛のニュース - Nスタえひめ｜あいテレビは6チャンネル",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0MjZTYkpRd3lGT210Q0FEZU83cVFMcW9OWVhMbThzM0dQWGdOelJLTGpDOWNjckswa2tPXzVRZF81bWRIMXI4My0wZzBZd21ubVd4bmlsaDBxdw?oc=5",
+   "org": "TBS NEWS DIG",
+   "pref": "愛媛県",
+   "date": "2026-12-10",
+   "source": "Google ニュース",
+   "kind": "実施情報",
+   "score": 25,
+   "first_seen": "2026-12-11",
+   "is_new": true,
+   "status": "open"
+  },
+  {
+   "id": "ec82bc2619cbe798",
+   "title": "自転車事故再現に「あ～」砥部の高校でスタントマンの交通安全教室「自分も気をつけよう」【愛媛】",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Nd1RxeFB4cGRETnI4X1VKQ29aRWViSnFINHhCbnF5ajVUb29BbW5JOTZNMHFBSzlBb1dZYi1VcGNMMDRrNGc2bjd1bXRpUQ?oc=5",
+   "org": "FNNプライムオンライン",
+   "pref": "愛媛県",
+   "date": "2026-12-10",
+   "source": "Google ニュース",
+   "kind": "実施情報",
+   "score": 25,
+   "first_seen": "2026-12-11",
    "is_new": true,
    "status": "open"
   },
