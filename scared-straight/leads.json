@@ -1,11 +1,25 @@
 {
- "generated_at": "2026-12-11 11:12",
- "generated_date": "2026-12-11",
- "new_count": 32,
- "deduped": 39,
+ "generated_at": "2026-12-12 11:33",
+ "generated_date": "2026-12-12",
+ "new_count": 31,
+ "deduped": 40,
  "due_soon_count": 0,
- "total": 398,
+ "total": 399,
  "items": [
+  {
+   "id": "119c43d6941cf587",
+   "title": "映画やドラマなどで活躍するスタントマンが交通事故をリアルに再現 中学校で自転車交通安全教室 盛岡市",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1POG95SkNhbnRuOFdnczJHUXlHQ1dOWXZDazhBa2xKcVhGUno3TzlKbm12T3dxYy1fd0hQUTlzMDdONWlWZmtVOEVheE9FQ090bzBUS2VaNnVaeENrR2lV?oc=5",
+   "org": "TBS NEWS DIG",
+   "pref": "岩手県",
+   "date": "2026-12-11",
+   "source": "Google ニュース",
+   "kind": "実施情報",
+   "score": 25,
+   "first_seen": "2026-08-10",
+   "is_new": false,
+   "status": "open"
+  },
   {
    "id": "46b1332418f83eeb",
    "title": "自転車と車の事故をリアルに再現 スタントマンによる交通安全教室（あいテレビ）",
@@ -45,7 +59,7 @@
    "kind": "実施情報",
    "score": 25,
    "first_seen": "2026-12-11",
-   "is_new": true,
+   "is_new": false,
    "status": "open"
   },
   {
@@ -59,7 +73,7 @@
    "kind": "実施情報",
    "score": 25,
    "first_seen": "2026-12-11",
-   "is_new": true,
+   "is_new": false,
    "status": "open"
   },
   {
@@ -1959,17 +1973,17 @@
    "status": "open"
   },
   {
-   "id": "119c43d6941cf587",
+   "id": "9e3de2232d9a6a5c",
    "title": "映画やドラマなどで活躍するスタントマンが交通事故をリアルに再現 中学校で自転車交通安全教室 盛岡市",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1POG95SkNhbnRuOFdnczJHUXlHQ1dOWXZDazhBa2xKcVhGUno3TzlKbm12T3dxYy1fd0hQUTlzMDdONWlWZmtVOEVheE9FQ090bzBUS2VaNnVaeENrR2lV?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UNG1aUXVlVE84NGRHR3JqeHhmVlBnZGZEaDdWa1ZNYUJQV3h2eUZsZ3BLYjJ6ODMxNVNnb00xNmphU3FxaFk1aG9ZcDRBOWVvSFYzU2s0ZndPMFpCRVMyZzUtTk1XMnc?oc=5",
    "org": "TBS NEWS DIG",
    "pref": "岩手県",
    "date": "2026-06-02",
    "source": "Google ニュース",
    "kind": "実施情報",
    "score": 25,
-   "first_seen": "2026-08-10",
-   "is_new": false,
+   "first_seen": "2026-12-12",
+   "is_new": true,
    "status": "open"
   },
   {
@@ -5165,6 +5179,20 @@
    "status": "open"
   },
   {
+   "id": "003aff51e4e15f03",
+   "title": "スケアード・ストレイト交通安全教室の動画を作成しました！",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdTFNXzA1UGF5R2RfYmZ3MnhCaVB0ZzJBaHphaU5ER2Z5VVJGRGd6V0UwTHN4ZHE1UUVtVDRJaF8ySzdnSGR4OUVuV3Q4c05WWG1YcC1fQ1dIeGp4dlV6WnVmdEgwc1RzeS1oYzZpMVNOUjh1dlpvcGVQdm1YaDRVUmlhU0M?oc=5",
+   "org": "千葉市",
+   "pref": "千葉県",
+   "date": "2018-07-10",
+   "source": "Google ニュース",
+   "kind": "実施情報",
+   "score": 60,
+   "first_seen": "2026-08-23",
+   "is_new": false,
+   "status": "open"
+  },
+  {
    "id": "5c85dca9dd59bcbb",
    "title": "スタントマンによる迫力の実演 自転車安全教室を開催",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVbm1PNmdESWc3TVMwWG9UcDVodGN5aC1ndlhIbEJnRFd2aTl2SkgzcGpXang2a1BkR2pmZ1Z3cGpMOVVIM0NPTjdpY1VWTl9qZWE4?oc=5",
@@ -5385,20 +5413,6 @@
    "kind": "実施情報",
    "score": 60,
    "first_seen": "2026-08-10",
-   "is_new": false,
-   "status": "open"
-  },
-  {
-   "id": "003aff51e4e15f03",
-   "title": "スケアード・ストレイト交通安全教室の動画を作成しました！",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdTFNXzA1UGF5R2RfYmZ3MnhCaVB0ZzJBaHphaU5ER2Z5VVJGRGd6V0UwTHN4ZHE1UUVtVDRJaF8ySzdnSGR4OUVuV3Q4c05WWG1YcC1fQ1dIeGp4dlV6WnVmdEgwc1RzeS1oYzZpMVNOUjh1dlpvcGVQdm1YaDRVUmlhU0M?oc=5",
-   "org": "千葉市",
-   "pref": "千葉県",
-   "date": "2016-03-14",
-   "source": "Google ニュース",
-   "kind": "実施情報",
-   "score": 60,
-   "first_seen": "2026-08-23",
    "is_new": false,
    "status": "open"
   },
