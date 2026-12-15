@@ -1,11 +1,53 @@
 {
- "generated_at": "2026-12-14 09:44",
- "generated_date": "2026-12-14",
- "new_count": 30,
+ "generated_at": "2026-12-15 15:48",
+ "generated_date": "2026-12-15",
+ "new_count": 35,
  "deduped": 41,
  "due_soon_count": 0,
- "total": 398,
+ "total": 400,
  "items": [
+  {
+   "id": "1f5c146b3f3faae7",
+   "title": "スタントマンによる交通安全教室の実施",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04SmRPVjQ3R2dKdlhCclJGWEdHUHlYbWh4OElTVGpnaExVMWRnY21sd3JZdnBmT3ctTjU5c3V4RFRhb0M3bFFlbS16bWNxd0lmM2FRR3lSUEpOMzNMLTZRbjZYd0Y?oc=5",
+   "org": "岐阜県公式ホームページ",
+   "pref": "岐阜県",
+   "date": "2026-12-15",
+   "source": "Google ニュース",
+   "kind": "実施情報",
+   "score": 25,
+   "first_seen": "2026-12-15",
+   "is_new": true,
+   "status": "open"
+  },
+  {
+   "id": "cc81f60e3302c307",
+   "title": "「迫力がすさまじく臨場感を感じた」 中学校で自転車の交通安全教室 スタントマンによる再現で衝撃など実感（KTNテレビ長崎）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VM0h0NXMwOFZ2U3ZnWElYVWQ5S042Q0dEdmx6R05OZVFFSGtVbWlNWkpFTEQ3S2JwekpDTnh3Y3VoZFJ3MmtraDQxRmcxbHhfRVJ5Q0ZuN2FSMHM2dnEwUWdPTDJaYkowX1VwTnN0RGlINVNoNEhxNzBhc0ZyMG8?oc=5",
+   "org": "Yahoo!ニュース",
+   "pref": "長崎県",
+   "date": "2026-12-15",
+   "source": "Google ニュース",
+   "kind": "実施情報",
+   "score": 25,
+   "first_seen": "2026-12-15",
+   "is_new": true,
+   "status": "open"
+  },
+  {
+   "id": "70291e64ca2f6294",
+   "title": "スタントマン 自転車事故再現 湖西高で交通安全教室",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9waXE0dXliOFZ5a3g0elRRa3FXU0lpYWhJUlY0N0NSUWFEYkZrdlMtMG1KZVJrTHNYcEhIaGNsYVdNU0U0VTRQWTVmVVZwUQ?oc=5",
+   "org": "静岡新聞DIGITAL",
+   "pref": "静岡県",
+   "date": "2026-12-14",
+   "source": "Google ニュース",
+   "kind": "実施情報",
+   "score": 25,
+   "first_seen": "2026-12-15",
+   "is_new": true,
+   "status": "open"
+  },
   {
    "id": "119c43d6941cf587",
    "title": "映画やドラマなどで活躍するスタントマンが交通事故をリアルに再現 中学校で自転車交通安全教室 盛岡市",
@@ -3597,6 +3639,20 @@
    "status": "open"
   },
   {
+   "id": "81831e5b3ea03989",
+   "title": "事故をスタントマンが再現 危険性を山形市の高校生に呼びかける交通安全教室",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJazRiM1otaGtFaDBuRE9tZmRMcVBYRkdfczNhOVFkMTg0MHZuWC16UlpDUS03ekRzdDZ2TUZPTXBPN082bVotYk4wNlJrSlpzVmJfVEZ6Y2c0OTdBblpv?oc=5",
+   "org": "ライブドアニュース",
+   "pref": "山形県",
+   "date": "2025-04-18",
+   "source": "Google ニュース",
+   "kind": "実施情報",
+   "score": 25,
+   "first_seen": "2026-12-15",
+   "is_new": true,
+   "status": "open"
+  },
+  {
    "id": "d032ff41c7009ee0",
    "title": "気を抜くと大きな事故に 交通事故再現 迫真の演技で中学生に啓発",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JYlFwNVB2UzVmQnJ4RU4xaDFMbEk0WThFODBPS0xNTEJXQmZIN2dtUkhJaEtUbzkzQWliWEVpV3kxR2RCLXlZOWtobVNldjk3X2lWV2JXbkxQMkE?oc=5",
@@ -4336,6 +4392,20 @@
    "score": 25,
    "first_seen": "2026-08-10",
    "is_new": false,
+   "status": "open"
+  },
+  {
+   "id": "5f4b3445d49bc0af",
+   "title": "【動画】スタントマンが交通事故再現 武雄青陵中学校で交通安全教室 | まちの話題 | 佐賀県のニュース",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TMlhsTGtpb0kwVGlCWDV2TEk4aldCMkF1dzFxSUNUb0lSUXpQXzkwVkY0NERDMHVESTc0R1Q1Z01QRlM1b29nejdSalE0RDlacWtIMC1n?oc=5",
+   "org": "佐賀新聞",
+   "pref": "佐賀県",
+   "date": "2023-07-17",
+   "source": "Google ニュース",
+   "kind": "実施情報",
+   "score": 25,
+   "first_seen": "2026-12-15",
+   "is_new": true,
    "status": "open"
   },
   {
@@ -5539,48 +5609,6 @@
    "kind": "実施情報",
    "score": 25,
    "first_seen": "2026-09-02",
-   "is_new": false,
-   "status": "open"
-  },
-  {
-   "id": "4181626083237fb5",
-   "title": "スケアード（恐怖）ストレート（直視）",
-   "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOVWRybW5yWGttNlRGY1JidkFOTzIxS2pUbGRDaXRRNXFJbVVqYzVjOXRaWHFreFoxSE9wdmpHUVo5aFF5cFg5UlF1Y3hRRTBFdXk5UnZWU18yWU4zSnNjWWRObXdJREFwekZlQXRyWDlhWkJINk1BWVJhN1lvXzM5dlU2ZVY4dmRCZTN0a3R4ZkRiYzJfdU12cDRRZVBpcDZDcHF5bHlKY3J5TDgwMWNXUVhPNGxqNTNNMURVb1p4X25fV3FLX01HdjJvX2ZaWEw1Z05WZmtXdjE1eHgtZ2RFVWxYYzhVSUFGa3RuTTZCQkNFY0FMMGhiT2U4RWxzTDhnUl9JS3o0cEFuemNqLTRnbWJqdmFVZEg4WEdVdloxVE1PNnFtZGZxb1NvWUVUbURXNnRFQWIweDNIUDZDY09J?oc=5",
-   "org": "公明党",
-   "pref": "",
-   "date": "2011-10-26",
-   "source": "Google ニュース",
-   "kind": "実施情報",
-   "score": 50,
-   "first_seen": "2026-08-10",
-   "is_new": false,
-   "status": "open"
-  },
-  {
-   "id": "7eba7a8ddf09c709",
-   "title": "和田中学校で、「スケアードストレート」",
-   "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNOFdpVG8zRnJtNVRveTh3ODlBYVdNTEY1Y2lTZXZCQkZabkhKMjJLemhlTzEyWGswSnlpLTRzR21CZkk0RnlnVUd6Nk5zU0s3UmNkQndVY09CUFFsSTNZb3hTMTlvc3ZqN29UX0hWbjhaSmJLSHQ0WFlJRDBKUHlmdHlHb2xZLTVYd1NpUFdqcmcxdWh6R1JUMlJ2WWkyQ0poM01HTlBnU3JoaFFjZDNsM0pfb2JGd2NEQmdlVmswTGJ2YkNWZktwYm5faUdINHlWVGRYU0kyMy1EdjhWMWhmT21iMXp1dWxRTVYxVklNZVZVWWRsVHFvd1pqY09oa05ZdWdDdjU3a0NCZ2Z0MURYck9wNGlKWml1NXo5TFpxYXFnZFJ1RmFzT0FhSmhTT0JYTHUyb0toLVM3NGNZUkk2c1dDTDlpT295RWhn?oc=5",
-   "org": "公明党",
-   "pref": "",
-   "date": "2011-10-20",
-   "source": "Google ニュース",
-   "kind": "実施情報",
-   "score": 50,
-   "first_seen": "2026-08-10",
-   "is_new": false,
-   "status": "open"
-  },
-  {
-   "id": "4bca6aef58fdba14",
-   "title": "スタントが交通事故を再現 洋光台で区内初イベント | 磯子区",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tUDBvNWRjQzRaemEwVmQ5c0hoSHE5aElOSkhRcW82eEZ6VHZJMU5vRnFTRnBVcnJMTVlYOVZWWmNoTXVod2dRV2JFQVJqMlU1TzNsQXhhTUJwTUNZV3pjbkRySnc?oc=5",
-   "org": "タウンニュース",
-   "pref": "神奈川県",
-   "date": "2011-07-28",
-   "source": "Google ニュース",
-   "kind": "実施情報",
-   "score": 15,
-   "first_seen": "2026-08-18",
    "is_new": false,
    "status": "open"
   }
