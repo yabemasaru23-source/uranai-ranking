@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15 15:48",
- "generated_date": "2026-12-15",
- "new_count": 35,
- "deduped": 41,
+ "generated_at": "2026-12-16 09:39",
+ "generated_date": "2026-12-16",
+ "new_count": 36,
+ "deduped": 39,
  "due_soon_count": 0,
  "total": 400,
  "items": [
@@ -17,7 +17,7 @@
    "kind": "実施情報",
    "score": 25,
    "first_seen": "2026-12-15",
-   "is_new": true,
+   "is_new": false,
    "status": "open"
   },
   {
@@ -35,6 +35,20 @@
    "status": "open"
   },
   {
+   "id": "57aa103807f213b4",
+   "title": "スタントマン再現 自転車事故気を付けて 岡山・建部中で安全教室",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81aFR1bEtZZS1YOHdabU1yN0d3ejdQVTNzWlIwUWpOV01xdDFsRklDRlVOWmVEdnU0dHZrdzJSNWdqUU5DRUdVTEFjWUctbkF5cElRS2h1b2dNYXRtNkdaY29YOA?oc=5",
+   "org": "山陽新聞",
+   "pref": "岡山県",
+   "date": "2026-12-15",
+   "source": "Google ニュース",
+   "kind": "実施情報",
+   "score": 25,
+   "first_seen": "2026-12-16",
+   "is_new": true,
+   "status": "open"
+  },
+  {
    "id": "70291e64ca2f6294",
    "title": "スタントマン 自転車事故再現 湖西高で交通安全教室",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9waXE0dXliOFZ5a3g0elRRa3FXU0lpYWhJUlY0N0NSUWFEYkZrdlMtMG1KZVJrTHNYcEhIaGNsYVdNU0U0VTRQWTVmVVZwUQ?oc=5",
@@ -45,7 +59,7 @@
    "kind": "実施情報",
    "score": 25,
    "first_seen": "2026-12-15",
-   "is_new": true,
+   "is_new": false,
    "status": "open"
   },
   {
@@ -166,7 +180,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JclFXNlpIcE1LdXBMM25NYjhwbG01VkpiRzBZczV0TjdoVjdxNzJqY3lnYWc2NmlEdHVoSzJfVmtVZWpVWmZxWEllN0dlT1JLa1Z4RkU0akhBY3lVTjhwcUQ1bVQ?oc=5",
    "org": "タウンニュース",
    "pref": "神奈川県",
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "source": "Google ニュース",
    "kind": "実施情報",
    "score": 25,
@@ -1292,6 +1306,20 @@
    "score": 25,
    "first_seen": "2026-10-06",
    "is_new": false,
+   "status": "open"
+  },
+  {
+   "id": "95c8d8736c5b44fe",
+   "title": "スタントマンが自転車の交通事故を再現 高校で交通安全教室（2026年10月4日掲載）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rMU1kb0FKQzdCdGZxNnFVY1Voai1kcmFtM0VSWV8td3NMQ1dZbWhEUzdoVTVvdmJPNXVnVk1UU2hmNkE1VV8xa01aZzV5RDdkbjhJUlpTZUVvVHI1MHVid2RuX1U0N1hZYUNvaUZVWE90Wkk1Q0xzN0s3XzdzZ3c?oc=5",
+   "org": "日テレNEWS NNN",
+   "pref": "",
+   "date": "2026-10-04",
+   "source": "Google ニュース",
+   "kind": "実施情報",
+   "score": 25,
+   "first_seen": "2026-12-16",
+   "is_new": true,
    "status": "open"
   },
   {
@@ -4717,6 +4745,20 @@
    "status": "open"
   },
   {
+   "id": "7eff3a077cbafd29",
+   "title": "スケアード・ストレイト開催に✨",
+   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNb0JBUV9Dallyb0lFN25DWXdFNVEzQnZDcDJKdF9Ca2VpYXFicUV1YlhrZUVJdlF4ZXVSeENCeFJZYmpDOWF0OHp1TmZnYXlnUVBzRUpYR0k1ZndZblJFLW1nRkctWmJnVUZRYzlCSFE4Tld5TzRBVkdfMDJBdjduNVpZX2dLb0luX1pCUnk4c2V4RlM3NFhLLVVhbUlrZFFqajJJMENBdUZRdmJpNWxEa0NiNkJnOVdEQUJwQmx6VjhnUGd6UnhJNmFMTnF0WGtxc1BtR0xlZWh3czVldFdGWFFFUm5RMG14c0tYREhLRFFMSkRub3F0UkZYcG1XS0x5aWctLXdKa09tS0w3QXh6aGJfRXlVSExPMDA5TlYyUXUyc2VJMEJrMEln?oc=5",
+   "org": "公明党",
+   "pref": "",
+   "date": "2022-03-30",
+   "source": "Google ニュース",
+   "kind": "実施情報",
+   "score": 50,
+   "first_seen": "2026-12-16",
+   "is_new": true,
+   "status": "open"
+  },
+  {
    "id": "153bdfb99c6b2fb5",
    "title": "都立八潮高校でスケアード・ストレイト方式による交通安全教室を実施",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSl9JaGhWamdmY1hndWUyUmsyd3BYUkhQdENtX2x5MHNmVE5McmEyN2RoWk5lTE9SRjVFLUYxT2VIaS1CeGcwMWZfZGlBVzlpZnliX0IyaWN3V2tHMy1WV2tnWjBWbFZHX2xqSFZLQmdiSXlMY0xZS295V2c4dlV6WkVLWDBCZUJUd3ZWLVJZejB0RWl6NVpNSTNlal9nMFNDV1Q4?oc=5",
@@ -5567,48 +5609,6 @@
    "kind": "実施情報",
    "score": 25,
    "first_seen": "2026-11-05",
-   "is_new": false,
-   "status": "open"
-  },
-  {
-   "id": "e2a4702e0723715d",
-   "title": "今日はスケアードストレート",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQZG1KSEVlU0xmYXZTVDNEei1pczFaLWtQc1g2OG0wUDJ4N0NTNmstVk5hZ0Jtc0VRMFljMmQzaTBDTmJidFMwV1lhTV9YSUhZS2s3SmdkT3RpRzh4Z1Jwbk9Cdm1XWG9sNFdLMUIwX1JVNXpkMEhYbTViU2RYd3NwMGl3MXEzSzlpNzBJYjAtSFBUNWdyQ2N0RlpuZDR3SllGekZtM29Ua3g2SnpsVGhEMU5iSlZadUF5YjEyMFliU3F2SFJkaTQ4MVFNTjNSMnlWLTN3dmFseFYzSjNIZXFtdks5eWUwdGFNQ0t2NU9jR3IwWG1TVGgtZmF6MENybmsxQUZv?oc=5",
-   "org": "公明党",
-   "pref": "",
-   "date": "2013-10-23",
-   "source": "Google ニュース",
-   "kind": "実施情報",
-   "score": 50,
-   "first_seen": "2026-10-30",
-   "is_new": false,
-   "status": "open"
-  },
-  {
-   "id": "559b60a1df1b2aac",
-   "title": "海神中学校内で交通事故！の実演－市内初の「スケアード・ストレイト」実施",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oX2Vra1E4b3JELWJ4MTN2QlhMVkppNHJjXzduaG1GMy1YTDM1ekh0LUc0Vl9tcjRyTFZxZXRJbzU4UWRkOGxRUVlZMHhSMlFpM1hfbXd4MWl6eGNzYzIwMg?oc=5",
-   "org": "myfuna.net",
-   "pref": "千葉県",
-   "date": "2013-06-30",
-   "source": "Google ニュース",
-   "kind": "実施情報",
-   "score": 50,
-   "first_seen": "2026-08-10",
-   "is_new": false,
-   "status": "open"
-  },
-  {
-   "id": "609b427ef3184cc6",
-   "title": "「事故の恐怖、目に刻んで」 スタントマンが交通安全教室 | 逗子・葉山",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xOUFXSnRyQmdPaEd3Z2x1VkQ3ZUR3eTMwMEF4ZDNtXzI4ZWRwTWh5Y1NWUHhYQWxOb0RiTXhNa1p2dzZ1TVJQbzI1Ykl4VUUzZVViS3RUeXFxd3JaM2MxY3JxbjE?oc=5",
-   "org": "タウンニュース",
-   "pref": "神奈川県",
-   "date": "2012-11-02",
-   "source": "Google ニュース",
-   "kind": "実施情報",
-   "score": 25,
-   "first_seen": "2026-09-02",
    "is_new": false,
    "status": "open"
   }
