@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16 09:39",
- "generated_date": "2026-12-16",
- "new_count": 36,
- "deduped": 39,
+ "generated_at": "2026-12-17 01:57",
+ "generated_date": "2026-12-17",
+ "new_count": 34,
+ "deduped": 46,
  "due_soon_count": 0,
  "total": 400,
  "items": [
@@ -45,7 +45,7 @@
    "kind": "実施情報",
    "score": 25,
    "first_seen": "2026-12-16",
-   "is_new": true,
+   "is_new": false,
    "status": "open"
   },
   {
@@ -2354,7 +2354,7 @@
    "id": "2252e99d9d9657cb",
    "title": "スタントマンが事故再現 「こんなに怖いものとは知らなかった」 香芝高校で自転車交通安全教室",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kNEMwVkRXVy1UdUhNaV9aYUpfRFFTZTJQR2tPRHpmLVlISjZyTmYtY2N1c0gwU2VHcjM0ZHk3Q3FLVUlhcDJJdkpMMVpXeWhXV2Q3WEptRVlsakZZck00?oc=5",
-   "org": "奈良新聞デジタル",
+   "org": "奈良新聞",
    "pref": "奈良県",
    "date": "2026-05-15",
    "source": "Google ニュース",
@@ -3677,7 +3677,7 @@
    "kind": "実施情報",
    "score": 25,
    "first_seen": "2026-12-15",
-   "is_new": true,
+   "is_new": false,
    "status": "open"
   },
   {
@@ -4014,6 +4014,20 @@
    "score": 25,
    "first_seen": "2026-11-18",
    "is_new": false,
+   "status": "open"
+  },
+  {
+   "id": "4d074e2d6d3adee0",
+   "title": "スタントマンが事故をリアルに再現 自転車事故の4分の1は中高生 高校で交通安全教室 鹿児島",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13R1BtVFNBR2xHZFVnandOcHAtWThOazJkcjMtc3VkRzJCX2RzVVRHTXpibnFzQ3psZ2dDVWQ3bW1lTEJndG95VFdMTXNjc1oxNTVTZS1VSHZjRTYtOXE3RlZyRUlQOXM?oc=5",
+   "org": "TBS NEWS DIG",
+   "pref": "鹿児島県",
+   "date": "2024-07-02",
+   "source": "Google ニュース",
+   "kind": "実施情報",
+   "score": 25,
+   "first_seen": "2026-12-17",
+   "is_new": true,
    "status": "open"
   },
   {
@@ -4755,7 +4769,7 @@
    "kind": "実施情報",
    "score": 50,
    "first_seen": "2026-12-16",
-   "is_new": true,
+   "is_new": false,
    "status": "open"
   },
   {
@@ -5595,20 +5609,6 @@
    "kind": "実施情報",
    "score": 25,
    "first_seen": "2026-08-10",
-   "is_new": false,
-   "status": "open"
-  },
-  {
-   "id": "eb34664b56b7a7c5",
-   "title": "練馬の都立高校で自転車交通安全教室−スタントマンが事故再現",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nVFh2UlRsMmkwc0d0ckdHd1VPb2lCbmhDZGJEOXJmVWJ1LTdPVGdOa0oyM05Ja3drdjBZeWRoQU9UUHl2LXdjMFF6ci1KUmRJ?oc=5",
-   "org": "練馬経済新聞",
-   "pref": "",
-   "date": "2013-12-24",
-   "source": "Google ニュース",
-   "kind": "実施情報",
-   "score": 25,
-   "first_seen": "2026-11-05",
    "is_new": false,
    "status": "open"
   }
