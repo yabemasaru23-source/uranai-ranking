@@ -1,11 +1,25 @@
 {
- "generated_at": "2026-12-18 01:03",
- "generated_date": "2026-12-18",
+ "generated_at": "2026-12-19 00:56",
+ "generated_date": "2026-12-19",
  "new_count": 34,
  "deduped": 44,
  "due_soon_count": 0,
  "total": 400,
  "items": [
+  {
+   "id": "d5818e14094541db",
+   "title": "事故の衝撃をスタントマンが再現 太田市宝泉中で命を守る自転車教室",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9YOWtTcExDMXdKakx6dGFPRlRPa3NjdTlmQXN1SzhOZmxNT1M4QjBEWFc0WEMxOVQ0b1h0ZXZxZHBWVXJEa3ZpUGZ3?oc=5",
+   "org": "みんなの学校新聞",
+   "pref": "群馬県",
+   "date": "2026-12-18",
+   "source": "Google ニュース",
+   "kind": "実施情報",
+   "score": 25,
+   "first_seen": "2026-12-19",
+   "is_new": true,
+   "status": "open"
+  },
   {
    "id": "1f5c146b3f3faae7",
    "title": "スタントマンによる交通安全教室の実施",
@@ -73,20 +87,6 @@
    "kind": "実施情報",
    "score": 25,
    "first_seen": "2026-12-18",
-   "is_new": true,
-   "status": "open"
-  },
-  {
-   "id": "119c43d6941cf587",
-   "title": "映画やドラマなどで活躍するスタントマンが交通事故をリアルに再現 中学校で自転車交通安全教室 盛岡市",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1POG95SkNhbnRuOFdnczJHUXlHQ1dOWXZDazhBa2xKcVhGUno3TzlKbm12T3dxYy1fd0hQUTlzMDdONWlWZmtVOEVheE9FQ090bzBUS2VaNnVaeENrR2lV?oc=5",
-   "org": "TBS NEWS DIG",
-   "pref": "岩手県",
-   "date": "2026-12-11",
-   "source": "Google ニュース",
-   "kind": "実施情報",
-   "score": 25,
-   "first_seen": "2026-08-10",
    "is_new": false,
    "status": "open"
   },
@@ -2043,16 +2043,16 @@
    "status": "open"
   },
   {
-   "id": "9e3de2232d9a6a5c",
+   "id": "119c43d6941cf587",
    "title": "映画やドラマなどで活躍するスタントマンが交通事故をリアルに再現 中学校で自転車交通安全教室 盛岡市",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UNG1aUXVlVE84NGRHR3JqeHhmVlBnZGZEaDdWa1ZNYUJQV3h2eUZsZ3BLYjJ6ODMxNVNnb00xNmphU3FxaFk1aG9ZcDRBOWVvSFYzU2s0ZndPMFpCRVMyZzUtTk1XMnc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1POG95SkNhbnRuOFdnczJHUXlHQ1dOWXZDazhBa2xKcVhGUno3TzlKbm12T3dxYy1fd0hQUTlzMDdONWlWZmtVOEVheE9FQ090bzBUS2VaNnVaeENrR2lV?oc=5",
    "org": "TBS NEWS DIG",
    "pref": "岩手県",
    "date": "2026-06-02",
    "source": "Google ニュース",
    "kind": "実施情報",
    "score": 25,
-   "first_seen": "2026-12-12",
+   "first_seen": "2026-08-10",
    "is_new": false,
    "status": "open"
   },
