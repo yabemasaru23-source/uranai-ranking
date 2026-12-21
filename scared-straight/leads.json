@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-20 00:12",
- "generated_date": "2026-12-20",
- "new_count": 34,
+ "generated_at": "2026-12-21 00:48",
+ "generated_date": "2026-12-21",
+ "new_count": 33,
  "deduped": 43,
  "due_soon_count": 0,
  "total": 400,
@@ -346,7 +346,7 @@
    "id": "5ae75611f0021964",
    "title": "スタントマンが事故再現、危険性訴え 奈良県生駒市・光明中学校で自転車安全教室 青切符など交通ルールも説明",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4R1VVNEpYUWVtX2ZhNVlNTVBOa3BHZHVKX01ZSHgyVHVsZU5nSWtzOWNmX1J1dHdmdEpLMGtpMVZfbC1JV3VUR1RBVEI4ZHQ3OHY3ZDVfVEhaRWVscGN3?oc=5",
-   "org": "奈良新聞デジタル",
+   "org": "奈良新聞",
    "pref": "奈良県",
    "date": "2026-11-21",
    "source": "Google ニュース",
@@ -1375,7 +1375,7 @@
    "kind": "実施情報",
    "score": 25,
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status": "open"
   },
   {
@@ -2606,7 +2606,7 @@
    "id": "88a475a1507f97ab",
    "title": "見学無料・スタントマンがリアルな交通事故を再現「交通安全教室」、2/8•2/14 基山町営球場",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ySDVRYnJQbG1Ea3ZlUEhtNVdIXzVCYkdnZjNoR0JPUEdrR1VZOU5RT05jN295RVo2T1RjU3BYLUpyLTRXUk9OcmZUcW1wRXM?oc=5",
-   "org": "大字基山",
+   "org": "ooaza.com",
    "pref": "福岡県",
    "date": "2026-02-03",
    "source": "Google ニュース",
