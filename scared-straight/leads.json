@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21 00:48",
- "generated_date": "2026-12-21",
- "new_count": 33,
- "deduped": 43,
+ "generated_at": "2026-12-22 02:55",
+ "generated_date": "2026-12-22",
+ "new_count": 34,
+ "deduped": 47,
  "due_soon_count": 0,
  "total": 400,
  "items": [
@@ -2291,20 +2291,6 @@
    "kind": "実施情報",
    "score": 25,
    "first_seen": "2026-09-04",
-   "is_new": false,
-   "status": "open"
-  },
-  {
-   "id": "a6e46f1efba7ed0b",
-   "title": "「交通事故は怖い」スタントマンが再現！中学校で交通安全教室（静岡・藤枝市）",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONWtXRTdqdHpxa0JiUDhfZDhEdHZuOW1VaExqYk5rRkxwMTdHaEQtdm1jYVBnS1lHSkcyVU5HQVA5Wk9sdFAwVGJPbnhkVllITDY0ZnVrYjAtY0M3dGtJejFTUmY5S1JuM05VTmZ4U0k3ZHBhT2t1aXhIMjJyTkpYbEdVRzZEYUE?oc=5",
-   "org": "日テレNEWS NNN",
-   "pref": "静岡県",
-   "date": "2026-05-25",
-   "source": "Google ニュース",
-   "kind": "実施情報",
-   "score": 25,
-   "first_seen": "2026-11-05",
    "is_new": false,
    "status": "open"
   },
@@ -5581,6 +5567,20 @@
    "kind": "実施情報",
    "score": 25,
    "first_seen": "2026-10-17",
+   "is_new": true,
+   "status": "open"
+  },
+  {
+   "id": "1e2de2c7b5cb9a29",
+   "title": "本気すぎる！神戸市立中学校で行われるスタントマンによる「自転車交通安全教室」がすごすぎる。",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Ob3g5b3JXNmN6cUxxU3ZfX25ISDZIemVWVmlWa19RY3lQdWtKZXhpMUo0aFRUQ1dxc3NNamxsZlg4QWhQVmY4TkFFd2I4WU1YcW0wbE5tRUtpdUhqa3c?oc=5",
+   "org": "神戸ジャーナル",
+   "pref": "兵庫県",
+   "date": "2015-07-14",
+   "source": "Google ニュース",
+   "kind": "実施情報",
+   "score": 25,
+   "first_seen": "2026-12-22",
    "is_new": true,
    "status": "open"
   },
