@@ -1,11 +1,25 @@
 {
- "generated_at": "2026-12-23 01:50",
- "generated_date": "2026-12-23",
- "new_count": 33,
- "deduped": 47,
+ "generated_at": "2026-12-24 02:00",
+ "generated_date": "2026-12-24",
+ "new_count": 36,
+ "deduped": 45,
  "due_soon_count": 0,
  "total": 400,
  "items": [
+  {
+   "id": "cb8f4837a2efdf12",
+   "title": "〈相模原南署管内〉 地域一丸で交通安全啓発 提灯やスタントで事故防止呼び掛け〈相模原市南区〉",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWUFoSUdPbU5BdUFTODJfWnFmM1Y4elBwNTZ2U1BDei1GeHJpamM1TFlHUkhBWVNyRXo4enJZc1JSS0JlS0M3dmtTZlJmTXdiQUNlS1hwTmo1QWRJU1ZEYy1OSzVKVzk1Q3lNblRNOVdrWVBQX2NKS2dSeEMzQ3o5cdIBgAFBVV95cUxOWUFoSUdPbU5BdUFTODJfWnFmM1Y4elBwNTZ2U1BDei1GeHJpamM1TFlHUkhBWVNyRXo4enJZc1JSS0JlS0M3dmtTZlJmTXdiQUNlS1hwTmo1QWRJU1ZEYy1OSzVKVzk1Q3lNblRNOVdrWVBQX2NKS2dSeEMzQ3o5cQ?oc=5",
+   "org": "ｄメニューニュース",
+   "pref": "神奈川県",
+   "date": "2026-12-23",
+   "source": "Google ニュース",
+   "kind": "実施情報",
+   "score": 25,
+   "first_seen": "2026-12-24",
+   "is_new": true,
+   "status": "open"
+  },
   {
    "id": "d5818e14094541db",
    "title": "事故の衝撃をスタントマンが再現 太田市宝泉中で命を守る自転車教室",
@@ -2295,6 +2309,20 @@
    "status": "open"
   },
   {
+   "id": "a6e46f1efba7ed0b",
+   "title": "「交通事故は怖い」スタントマンが再現！中学校で交通安全教室（静岡・藤枝市）",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONWtXRTdqdHpxa0JiUDhfZDhEdHZuOW1VaExqYk5rRkxwMTdHaEQtdm1jYVBnS1lHSkcyVU5HQVA5Wk9sdFAwVGJPbnhkVllITDY0ZnVrYjAtY0M3dGtJejFTUmY5S1JuM05VTmZ4U0k3ZHBhT2t1aXhIMjJyTkpYbEdVRzZEYUE?oc=5",
+   "org": "日テレNEWS NNN",
+   "pref": "静岡県",
+   "date": "2026-05-25",
+   "source": "Google ニュース",
+   "kind": "実施情報",
+   "score": 25,
+   "first_seen": "2026-12-24",
+   "is_new": true,
+   "status": "open"
+  },
+  {
    "id": "c1b1e79245666eb5",
    "title": "スタントマン 交通事故再現 会津高で交通教室",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAtLTNWb0NNTDJjckp4ZDU5aXRrRGg2c2JuUE1DZHpNSTJOcUVvQVBTS3ZTVzRZNTh5Nmp2TUxuZ2I4cWdCUmNobkw4R19sYk0?oc=5",
@@ -2592,7 +2620,7 @@
    "id": "88a475a1507f97ab",
    "title": "見学無料・スタントマンがリアルな交通事故を再現「交通安全教室」、2/8•2/14 基山町営球場",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ySDVRYnJQbG1Ea3ZlUEhtNVdIXzVCYkdnZjNoR0JPUEdrR1VZOU5RT05jN295RVo2T1RjU3BYLUpyLTRXUk9OcmZUcW1wRXM?oc=5",
-   "org": "ooaza.com",
+   "org": "大字基山",
    "pref": "福岡県",
    "date": "2026-02-03",
    "source": "Google ニュース",
@@ -4703,6 +4731,20 @@
    "status": "open"
   },
   {
+   "id": "e75ed659b47e2ec6",
+   "title": "交通安全教育、「事故を直視」で成果 スタントマンが実演",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zVi10Q2tFR1ozVWhSaHVYaURoNEJJZWJ4dVhQLWpseksxdEFHc3d2SzQxN2pBR0FvZXRmeVhkVkJGT0xvb1ZBaDhKdVo1emVybDVR?oc=5",
+   "org": "日本教育新聞電子版 NIKKYOWEB",
+   "pref": "",
+   "date": "2022-09-12",
+   "source": "Google ニュース",
+   "kind": "実施情報",
+   "score": 25,
+   "first_seen": "2026-12-24",
+   "is_new": true,
+   "status": "open"
+  },
+  {
    "id": "d4c9f55678b0a6f7",
    "title": "伊勢原で交通安全教室 スタントマンが自転車事故を再現",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kb21XNEtoZTB3ZWdWdXRrYTFwSU4xaVc2NXJGNFF1QnFuU3NhLWZ0dWEwLWgxWHEyTXQtNHlUeWpJV2doVF9pcjhHWTB3b1pKM29OYUlNN0FoSlluOVkxaXk3OE1qQQ?oc=5",
@@ -5568,48 +5610,6 @@
    "score": 25,
    "first_seen": "2026-10-17",
    "is_new": true,
-   "status": "open"
-  },
-  {
-   "id": "1e2de2c7b5cb9a29",
-   "title": "本気すぎる！神戸市立中学校で行われるスタントマンによる「自転車交通安全教室」がすごすぎる。",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Ob3g5b3JXNmN6cUxxU3ZfX25ISDZIemVWVmlWa19RY3lQdWtKZXhpMUo0aFRUQ1dxc3NNamxsZlg4QWhQVmY4TkFFd2I4WU1YcW0wbE5tRUtpdUhqa3c?oc=5",
-   "org": "神戸ジャーナル",
-   "pref": "兵庫県",
-   "date": "2015-07-14",
-   "source": "Google ニュース",
-   "kind": "実施情報",
-   "score": 25,
-   "first_seen": "2026-12-22",
-   "is_new": false,
-   "status": "open"
-  },
-  {
-   "id": "011b05c05e0f008b",
-   "title": "スタントマンが自転車安全教室 県内中・高校で開催",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2QnUzQzFVbUszVEw5WWMwVzlqclhlX0t0dGhUU3h2QWQ2dEt6NEx6MWlrZmhvM0tNeURwZ2czbkVyX3ZGRnZKQ0ZTYVFpbGRkUFE?oc=5",
-   "org": "徳島新聞デジタル",
-   "pref": "徳島県",
-   "date": "2015-05-25",
-   "source": "Google ニュース",
-   "kind": "実施情報",
-   "score": 25,
-   "first_seen": "2026-08-10",
-   "is_new": false,
-   "status": "open"
-  },
-  {
-   "id": "5c9149f3f68f1429",
-   "title": "スタントマンが事故再現 水戸・城東小で交通安全教室",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1NEN4dUN4SzBpd2Z1djRRV3lab3RyUWZwVmpmOHE0OVdFN1V5OEpJMDdDYTNSdTVjN3c2YnZJazRyWDZ3M3h0UWoyTGs0VmFHN3AydDNLeHdMc2dWd1ZnT1U0WEl3WGwzREhmNXd4Ykc?oc=5",
-   "org": "茨城新聞クロスアイ",
-   "pref": "茨城県",
-   "date": "2014-10-19",
-   "source": "Google ニュース",
-   "kind": "実施情報",
-   "score": 25,
-   "first_seen": "2026-08-10",
-   "is_new": false,
    "status": "open"
   }
  ]
