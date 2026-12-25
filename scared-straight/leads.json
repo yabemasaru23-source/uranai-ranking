@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-24 02:00",
- "generated_date": "2026-12-24",
- "new_count": 36,
- "deduped": 45,
+ "generated_at": "2026-12-25 01:57",
+ "generated_date": "2026-12-25",
+ "new_count": 33,
+ "deduped": 46,
  "due_soon_count": 0,
  "total": 400,
  "items": [
@@ -17,7 +17,7 @@
    "kind": "実施情報",
    "score": 25,
    "first_seen": "2026-12-24",
-   "is_new": true,
+   "is_new": false,
    "status": "open"
   },
   {
@@ -2319,7 +2319,7 @@
    "kind": "実施情報",
    "score": 25,
    "first_seen": "2026-12-24",
-   "is_new": true,
+   "is_new": false,
    "status": "open"
   },
   {
@@ -4741,7 +4741,7 @@
    "kind": "実施情報",
    "score": 25,
    "first_seen": "2026-12-24",
-   "is_new": true,
+   "is_new": false,
    "status": "open"
   },
   {
