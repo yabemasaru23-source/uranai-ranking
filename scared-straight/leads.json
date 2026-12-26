@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25 01:57",
- "generated_date": "2026-12-25",
+ "generated_at": "2026-12-26 01:53",
+ "generated_date": "2026-12-26",
  "new_count": 33,
- "deduped": 46,
+ "deduped": 45,
  "due_soon_count": 0,
  "total": 400,
  "items": [
@@ -1491,6 +1491,20 @@
    "score": 25,
    "first_seen": "2026-09-05",
    "is_new": false,
+   "status": "open"
+  },
+  {
+   "id": "e1aa57416cd7bdbc",
+   "title": "プロのスタントマンが事故や違反を再現 亘理高校で自転車安全教室が行われ生徒200人がルールを守る大切さについて意識を高める 宮城",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JNmZVS0dSbGowT255LTV5Y3ROT0t4dXg5RFRleUxzSWtmLXhHVmpKUWRCRVE5RklhenY3QnBhaHVFdUJ0ZHIySXlKeDZ1NTJYbHo5ckx4ZlRHbkpfcE80?oc=5",
+   "org": "TBS NEWS DIG",
+   "pref": "宮城県",
+   "date": "2026-09-04",
+   "source": "Google ニュース",
+   "kind": "実施情報",
+   "score": 25,
+   "first_seen": "2026-12-26",
+   "is_new": true,
    "status": "open"
   },
   {
@@ -5596,20 +5610,6 @@
    "score": 15,
    "first_seen": "2026-09-17",
    "is_new": false,
-   "status": "open"
-  },
-  {
-   "id": "3a1ca137fb500279",
-   "title": "渋谷で交通事故を再現！ 「交通安全キャンペーン」が実施されました！",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBEUHZvalpqNzVBR2JBRThQYXMwYnNkanlUWHEwcHNjYWo3RlVCWHRFZGNkRGdVTmxZT2ZXNE5tWGd3amJ2dWd1REp3?oc=5",
-   "org": "Webオートバイ",
-   "pref": "",
-   "date": "2016-01-11",
-   "source": "Google ニュース",
-   "kind": "実施情報",
-   "score": 25,
-   "first_seen": "2026-10-17",
-   "is_new": true,
    "status": "open"
   }
  ]
