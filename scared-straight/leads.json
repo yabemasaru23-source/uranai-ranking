@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-27 01:04",
- "generated_date": "2026-12-27",
- "new_count": 32,
- "deduped": 45,
+ "generated_at": "2026-12-28 01:45",
+ "generated_date": "2026-12-28",
+ "new_count": 33,
+ "deduped": 47,
  "due_soon_count": 0,
  "total": 400,
  "items": [
@@ -31,20 +31,6 @@
    "kind": "実施情報",
    "score": 25,
    "first_seen": "2026-12-19",
-   "is_new": false,
-   "status": "open"
-  },
-  {
-   "id": "1df2d97256fc0fbb",
-   "title": "スタントマン再現 自転車事故気を付けて 岡山・建部中で安全教室",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLRDBzRlduWWthQWdxZzdnNXVrQkp3cG5OVWhWMk1rd0pjemItN01BTDdfQlhVc19NaUdQVHFHZ2F3dGMwZlE2eUs0SXFReWdGWUZLZnkzNktBT0NQbG5UYWYxODY0Vms?oc=5",
-   "org": "山陽新聞",
-   "pref": "岡山県",
-   "date": "2026-12-17",
-   "source": "Google ニュース",
-   "kind": "実施情報",
-   "score": 25,
-   "first_seen": "2026-12-06",
    "is_new": false,
    "status": "open"
   },
@@ -1169,11 +1155,11 @@
    "status": "open"
   },
   {
-   "id": "317a4a5aa21f22a4",
-   "title": "スマホ片手に自転車･･･スタントマンが事故再現 長野市川中島中で交通安全教室【動画付き】",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yb1hLQjRlTnpJSFplOVJZY1c1eWN6THc2ejliYjA1MU9YS3d5dFN1T1NZdHhGZWR0eTRjWGtoUHFnSXd1Ylo3aU14cVg5d1RiM1J1QVN0OURQcXlQSnQ5NDNJa3lTbTc3MWxjMGNkcFU?oc=5",
-   "org": "信濃毎日新聞デジタル",
-   "pref": "長野県",
+   "id": "e8d267678c91e18d",
+   "title": "スタントマン再現 自転車事故気を付けて 岡山・建部中で安全教室",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNTkh6eG1xLU9SVUdkX2FFTFZaRWtkYnNKWk5LelBjcWljcV9mMlZVbzdUTndNbEV1R1p3QkdySEpjVFcxRU1STExhYkF6d3g0eHBONmFTYWVreG1FWXB0aXg3TEFZMElB?oc=5",
+   "org": "山陽新聞",
+   "pref": "岡山県",
    "date": "2026-10-15",
    "source": "Google ニュース",
    "kind": "実施情報",
@@ -1183,11 +1169,11 @@
    "status": "open"
   },
   {
-   "id": "e8d267678c91e18d",
-   "title": "スタントマン再現 自転車事故気を付けて 岡山・建部中で安全教室",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNTkh6eG1xLU9SVUdkX2FFTFZaRWtkYnNKWk5LelBjcWljcV9mMlZVbzdUTndNbEV1R1p3QkdySEpjVFcxRU1STExhYkF6d3g0eHBONmFTYWVreG1FWXB0aXg3TEFZMElB?oc=5",
-   "org": "山陽新聞",
-   "pref": "岡山県",
+   "id": "317a4a5aa21f22a4",
+   "title": "スマホ片手に自転車･･･スタントマンが事故再現 長野市川中島中で交通安全教室【動画付き】",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yb1hLQjRlTnpJSFplOVJZY1c1eWN6THc2ejliYjA1MU9YS3d5dFN1T1NZdHhGZWR0eTRjWGtoUHFnSXd1Ylo3aU14cVg5d1RiM1J1QVN0OURQcXlQSnQ5NDNJa3lTbTc3MWxjMGNkcFU?oc=5",
+   "org": "信濃毎日新聞デジタル",
+   "pref": "長野県",
    "date": "2026-10-15",
    "source": "Google ニュース",
    "kind": "実施情報",
@@ -5610,6 +5596,20 @@
    "score": 15,
    "first_seen": "2026-09-17",
    "is_new": false,
+   "status": "open"
+  },
+  {
+   "id": "1e2de2c7b5cb9a29",
+   "title": "本気すぎる！神戸市立中学校で行われるスタントマンによる「自転車交通安全教室」がすごすぎる。",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Ob3g5b3JXNmN6cUxxU3ZfX25ISDZIemVWVmlWa19RY3lQdWtKZXhpMUo0aFRUQ1dxc3NNamxsZlg4QWhQVmY4TkFFd2I4WU1YcW0wbE5tRUtpdUhqa3c?oc=5",
+   "org": "神戸ジャーナル",
+   "pref": "兵庫県",
+   "date": "2015-07-14",
+   "source": "Google ニュース",
+   "kind": "実施情報",
+   "score": 25,
+   "first_seen": "2026-12-28",
+   "is_new": true,
    "status": "open"
   }
  ]
