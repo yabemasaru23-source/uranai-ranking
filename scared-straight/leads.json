@@ -1,11 +1,25 @@
 {
- "generated_at": "2026-12-29 04:02",
- "generated_date": "2026-12-29",
- "new_count": 33,
+ "generated_at": "2026-12-30 02:18",
+ "generated_date": "2026-12-30",
+ "new_count": 34,
  "deduped": 47,
  "due_soon_count": 0,
  "total": 400,
  "items": [
+  {
+   "id": "f97debd8d2caa166",
+   "title": "自転車事故、怖さ実感 津田高で交通安全教室 スタントマンが再現",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE15eEF5RDNkdHhUcGNnT3J2RjJJdXJ4RjFlWVNVX1h0dkdJNHJmT1NPd0szWks3SThCVFBoR3ZjU3hOczNzMFZ5M1Raaw?oc=5",
+   "org": "47NEWS",
+   "pref": "",
+   "date": "2026-12-29",
+   "source": "Google ニュース",
+   "kind": "実施情報",
+   "score": 25,
+   "first_seen": "2026-12-30",
+   "is_new": true,
+   "status": "open"
+  },
   {
    "id": "cb8f4837a2efdf12",
    "title": "〈相模原南署管内〉 地域一丸で交通安全啓発 提灯やスタントで事故防止呼び掛け〈相模原市南区〉",
@@ -31,6 +45,20 @@
    "kind": "実施情報",
    "score": 25,
    "first_seen": "2026-12-19",
+   "is_new": false,
+   "status": "open"
+  },
+  {
+   "id": "9bcc265de5621fc0",
+   "title": "体を張った『交通安全教室』スタントマンが再現した自転車事故の“恐怖”を実感した中学生たち 新潟・長岡市",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0QU1WUmtrQ3BiVlZTaGVBQUhZamtCYVJIZ2lyb3JEc05QT2tLYXNkbjNVZjFKNzVxQWtvb09keTRvb1Z0VTB0dnZHTG44RktmSVRrd1VObnVmLXJCejZZ?oc=5",
+   "org": "TBS NEWS DIG",
+   "pref": "新潟県",
+   "date": "2026-12-16",
+   "source": "Google ニュース",
+   "kind": "実施情報",
+   "score": 25,
+   "first_seen": "2026-08-10",
    "is_new": false,
    "status": "open"
   },
@@ -2141,20 +2169,6 @@
    "status": "open"
   },
   {
-   "id": "9bcc265de5621fc0",
-   "title": "体を張った『交通安全教室』スタントマンが再現した自転車事故の“恐怖”を実感した中学生たち 新潟・長岡市",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0QU1WUmtrQ3BiVlZTaGVBQUhZamtCYVJIZ2lyb3JEc05QT2tLYXNkbjNVZjFKNzVxQWtvb09keTRvb1Z0VTB0dnZHTG44RktmSVRrd1VObnVmLXJCejZZ?oc=5",
-   "org": "TBS NEWS DIG",
-   "pref": "新潟県",
-   "date": "2026-05-28",
-   "source": "Google ニュース",
-   "kind": "実施情報",
-   "score": 25,
-   "first_seen": "2026-08-10",
-   "is_new": false,
-   "status": "open"
-  },
-  {
    "id": "6ad2334e35a03121",
    "title": "教えるのはプロのスタントマン！自転車がぐちゃぐちゃに…体を張った事故の再現で交通ルールの大切さを伝える（山形・新庄市）",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80OGtPMFRnQnhPSTk4SVlxcTZNbTFBSDhpZU93UzQzVHd6eWpoQnJnNGM0TzA2RHpSMHVKWktPRVpRQU1yd2pLR1dHU0x2SHNUeWp4WUg2VVV5QQ?oc=5",
@@ -2180,6 +2194,20 @@
    "score": 25,
    "first_seen": "2026-08-10",
    "is_new": false,
+   "status": "open"
+  },
+  {
+   "id": "c3b8112ab4683592",
+   "title": "体を張った『交通安全教室』スタントマンが再現した自転車事故の“恐怖”を実感した中学生たち 新潟・長岡市",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zdmtUdmdBSGVLTmpTaEhnbW5nNEJGVFBOcXBqWEVoRmVGejVTRUVqMmViZExGLWFfcldFUS1pdDBSYTJCWHFDc2VGS1lXQ3kxV1hDUjJGM1NJMEJzWWhodzRZeDZiQWs?oc=5",
+   "org": "TBS NEWS DIG",
+   "pref": "新潟県",
+   "date": "2026-05-28",
+   "source": "Google ニュース",
+   "kind": "実施情報",
+   "score": 25,
+   "first_seen": "2026-12-30",
+   "is_new": true,
    "status": "open"
   },
   {
@@ -5582,34 +5610,6 @@
    "score": 60,
    "first_seen": "2026-08-10",
    "is_new": false,
-   "status": "open"
-  },
-  {
-   "id": "88a3591327b6f66f",
-   "title": "危ない！事故を実演 川崎の小学校でスタントマン",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hVkJSVUgxUW1aTXNYa1NjdGpFZ1J4OXZvR0J2SE5VdC1YOGxXOW84OV9GdW9YS0RZMmRLcldaWENCVGtrZHdyclFlUTBlQlNOMXJTTlhSTnQyZFlFaVFn?oc=5",
-   "org": "カナロコ",
-   "pref": "神奈川県",
-   "date": "2016-01-16",
-   "source": "Google ニュース",
-   "kind": "実施情報",
-   "score": 15,
-   "first_seen": "2026-09-17",
-   "is_new": false,
-   "status": "open"
-  },
-  {
-   "id": "1e2de2c7b5cb9a29",
-   "title": "本気すぎる！神戸市立中学校で行われるスタントマンによる「自転車交通安全教室」がすごすぎる。",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Ob3g5b3JXNmN6cUxxU3ZfX25ISDZIemVWVmlWa19RY3lQdWtKZXhpMUo0aFRUQ1dxc3NNamxsZlg4QWhQVmY4TkFFd2I4WU1YcW0wbE5tRUtpdUhqa3c?oc=5",
-   "org": "神戸ジャーナル",
-   "pref": "兵庫県",
-   "date": "2015-07-14",
-   "source": "Google ニュース",
-   "kind": "実施情報",
-   "score": 25,
-   "first_seen": "2026-12-28",
-   "is_new": true,
    "status": "open"
   }
  ]
