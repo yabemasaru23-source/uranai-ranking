@@ -1,22 +1,22 @@
 {
- "generated_at": "2027-01-01 02:16",
- "generated_date": "2027-01-01",
+ "generated_at": "2027-01-02 02:18",
+ "generated_date": "2027-01-02",
  "new_count": 35,
- "deduped": 46,
+ "deduped": 47,
  "due_soon_count": 0,
  "total": 400,
  "items": [
   {
-   "id": "57aa103807f213b4",
+   "id": "e8d267678c91e18d",
    "title": "スタントマン再現 自転車事故気を付けて 岡山・建部中で安全教室",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81aFR1bEtZZS1YOHdabU1yN0d3ejdQVTNzWlIwUWpOV01xdDFsRklDRlVOWmVEdnU0dHZrdzJSNWdqUU5DRUdVTEFjWUctbkF5cElRS2h1b2dNYXRtNkdaY29YOA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNTkh6eG1xLU9SVUdkX2FFTFZaRWtkYnNKWk5LelBjcWljcV9mMlZVbzdUTndNbEV1R1p3QkdySEpjVFcxRU1STExhYkF6d3g0eHBONmFTYWVreG1FWXB0aXg3TEFZMElB?oc=5",
    "org": "山陽新聞",
    "pref": "岡山県",
    "date": "2026-12-31",
    "source": "Google ニュース",
    "kind": "実施情報",
    "score": 25,
-   "first_seen": "2026-12-16",
+   "first_seen": "2026-10-15",
    "is_new": false,
    "status": "open"
   },
@@ -1211,20 +1211,6 @@
    "status": "open"
   },
   {
-   "id": "e8d267678c91e18d",
-   "title": "スタントマン再現 自転車事故気を付けて 岡山・建部中で安全教室",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNTkh6eG1xLU9SVUdkX2FFTFZaRWtkYnNKWk5LelBjcWljcV9mMlZVbzdUTndNbEV1R1p3QkdySEpjVFcxRU1STExhYkF6d3g0eHBONmFTYWVreG1FWXB0aXg3TEFZMElB?oc=5",
-   "org": "山陽新聞",
-   "pref": "岡山県",
-   "date": "2026-10-15",
-   "source": "Google ニュース",
-   "kind": "実施情報",
-   "score": 25,
-   "first_seen": "2026-10-15",
-   "is_new": false,
-   "status": "open"
-  },
-  {
    "id": "317a4a5aa21f22a4",
    "title": "スマホ片手に自転車･･･スタントマンが事故再現 長野市川中島中で交通安全教室【動画付き】",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yb1hLQjRlTnpJSFplOVJZY1c1eWN6THc2ejliYjA1MU9YS3d5dFN1T1NZdHhGZWR0eTRjWGtoUHFnSXd1Ylo3aU14cVg5d1RiM1J1QVN0OURQcXlQSnQ5NDNJa3lTbTc3MWxjMGNkcFU?oc=5",
@@ -1250,6 +1236,20 @@
    "score": 25,
    "first_seen": "2026-10-15",
    "is_new": false,
+   "status": "open"
+  },
+  {
+   "id": "1df2d97256fc0fbb",
+   "title": "スタントマン再現 自転車事故気を付けて 岡山・建部中で安全教室",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLRDBzRlduWWthQWdxZzdnNXVrQkp3cG5OVWhWMk1rd0pjemItN01BTDdfQlhVc19NaUdQVHFHZ2F3dGMwZlE2eUs0SXFReWdGWUZLZnkzNktBT0NQbG5UYWYxODY0Vms?oc=5",
+   "org": "山陽新聞",
+   "pref": "岡山県",
+   "date": "2026-10-15",
+   "source": "Google ニュース",
+   "kind": "実施情報",
+   "score": 25,
+   "first_seen": "2027-01-02",
+   "is_new": true,
    "status": "open"
   },
   {
@@ -2662,7 +2662,7 @@
    "id": "88a475a1507f97ab",
    "title": "見学無料・スタントマンがリアルな交通事故を再現「交通安全教室」、2/8•2/14 基山町営球場",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ySDVRYnJQbG1Ea3ZlUEhtNVdIXzVCYkdnZjNoR0JPUEdrR1VZOU5RT05jN295RVo2T1RjU3BYLUpyLTRXUk9OcmZUcW1wRXM?oc=5",
-   "org": "大字基山",
+   "org": "ooaza.com",
    "pref": "福岡県",
    "date": "2026-02-03",
    "source": "Google ニュース",
@@ -5609,7 +5609,7 @@
    "kind": "実施情報",
    "score": 25,
    "first_seen": "2027-01-01",
-   "is_new": true,
+   "is_new": false,
    "status": "open"
   }
  ]
